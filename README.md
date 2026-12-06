@@ -1,8 +1,7 @@
 # TNSTC Usability Testing & Analysis
 
 Usability testing of the TNSTC interactive bus booking prototype.
-
-**Full report:** [TNSTC_Usability_Testing_Report.docx](TNSTC_Usability_Testing_Report.docx)
+**Full report:** [TNSTC_Usability_Testing_Report.pdf](TNSTC_Usability_Testing_Report.pdf)
 
 ## Summary
 - **Product tested:** TNSTC mobile booking prototype built in Figma
